@@ -24,6 +24,7 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
 `"require": {
     "laravel-rest-api": "^5.0"
 }`
+</pre>
 
 4. If you are running Laravel 5.6 or 5.7 add this line to composer.json:
 <pre>
@@ -44,6 +45,7 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
 `"require": {
     "laravel-rest-api": "^2.0"
 }`
+</pre>
 
 7. If you are running Laravel 5.3 add this line instead:
 <pre>
