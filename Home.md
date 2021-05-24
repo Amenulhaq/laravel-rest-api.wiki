@@ -5,7 +5,7 @@ You have a running API with just a few lines of code in your controller.
 **Note:** This package is still under development and not recommended for use in production.
 
 1. [Home](wiki)
-1. [Installation](Installation)
+1. [Installation](https://github.com/Amenulhaq/laravel-rest-api/wiki/Installation)
 1. [Configuration](Configuration)
 1. [Basic-Usage](Basic-Usage)
 1. [Routing](Routing)
