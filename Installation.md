@@ -7,18 +7,23 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
 
 1. If you are running Laravel 7 or above add this line to composer.json:
 
-	`"require": {
-		"laravel-rest-api": "^7.0"
-	}`
+<pre>
+`"require": {
+	"laravel-rest-api": "^7.0"
+}`
+</pre>
  
 2. If you are running Laravel 6 or above but below laravel 7 add this line to composer.json:
 
+<pre>
 `"require": {
     "laravel-rest-api": "^6.0"
 }`
+</pre>
 
 3. If you are running Laravel 5.8 or above but below laravel 6 add this line to composer.json:
 
+<pre>
 `"require": {
     "laravel-rest-api": "^5.0"
 }`
@@ -34,6 +39,7 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
 `"require": {
     "laravel-rest-api": "^3.0"
 }`
+</pre>
 
 6. If you are running Laravel 5.4 add this line instead:
 
@@ -46,12 +52,14 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
 `"require": {
     "laravel-rest-api": "^1.0"
 }`
+</pre>
 
 8. If you are running Laravel 5.2 or lower:
 
 `"require": {
     "laravel-rest-api": "^0.0"
 }`
+</pre>
 
 9. Run `composer update`
 
@@ -62,9 +70,11 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
     \RestAPI\Providers\ApiServiceProvider::class
     ...
 ];`
+</pre>
 
 `'alias' => [
     ...
     "ApiRoute" => \RestAPI\Facades\ApiRoute::class
     ...
 ];`
+</pre>
