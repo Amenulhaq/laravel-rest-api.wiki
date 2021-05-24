@@ -9,7 +9,7 @@ Note: You may not understand some of the options described below until you read 
 
 defaultLimit (default = 10)
 
-The default number of records to return when the user does not specify the `limit `parameter. You can set a value that suits your needs. For example, Facebook Graph API returns 25 records by default.
+The default number of records to return when the user does not specify the `limit` parameter. You can set a value that suits your needs. For example, Facebook Graph API returns 25 records by default.
 
 **maxLimit (default = 1000)**
 The maximum number of records a user can request in a single API call. Without this option, the user will be able to request an infinite number of records, in a single call, putting a heavy load on your API. It defaults to 1000.
