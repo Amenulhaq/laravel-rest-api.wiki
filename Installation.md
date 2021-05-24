@@ -69,10 +69,9 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
     ...
     \RestAPI\Providers\ApiServiceProvider::class
     ...
-];`
-</pre>
-<pre>
-`'alias' => [
+];
+
+'alias' => [
     ...
     "ApiRoute" => \RestAPI\Facades\ApiRoute::class
     ...
