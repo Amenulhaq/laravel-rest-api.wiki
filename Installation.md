@@ -6,11 +6,11 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
 ## Installation
 
 1. If you are running Laravel 7 or above add this line to composer.json:
-> 
-`"require": {
-    "laravel-rest-api": "^7.0"
-}`
-> 
+
+	`"require": {
+		"laravel-rest-api": "^7.0"
+	}`
+ 
 2. If you are running Laravel 6 or above but below laravel 7 add this line to composer.json:
 
 `"require": {
