@@ -6,9 +6,9 @@ This package has been tested with PHP versions 5.6 - 7.0 (basically those that L
 
 1. If you are running Laravel 6 or above add this line to composer.json:
 
-`"require": {`
-    `"laravel-rest-api": "^6.0"`
-`}`
+`"require": {
+    "laravel-rest-api": "^6.0"
+}`
 
 2. If you are running Laravel 5.8 or above but below laravel 6 add this line to composer.json:
 
