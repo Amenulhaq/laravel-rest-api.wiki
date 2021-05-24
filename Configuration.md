@@ -21,7 +21,7 @@ Add cross-origin headers to responses, enabling API calls from any domain. It is
 The package supports saving and updating models out of the box. This feature uses all fields from a request and assumes to be model attributes. If you are sending some fields that are not model attributes, specify them in this list.
 
 **prefix (default = api)**
-The prefix to add to API routes. Set it to `null `for no prefix.
+The prefix to add to API routes. Set it to `null` for no prefix.
 
 **defaultVersion (default = v1)**
 The package supports API versioning. This parameter defined what version should a route be assigned if no version is defined for it in `routes.php`. If this is set to `null`, no API version will be assigned that route.
