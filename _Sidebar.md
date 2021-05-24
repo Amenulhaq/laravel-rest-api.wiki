@@ -1,10 +1,10 @@
-1. Home
-1. Installation
-1. Configuration
-1. Basic Usage
-1. Routing
-1. Fetching Results
-1. Saving and Updating
-1. Exceptions
-1. Extending Capabilities
-1. Relations Endpoint
+1. [Home](wiki)
+2. [Installation](https://github.com/Amenulhaq/laravel-rest-api/wiki/Installation)
+3. [Configuration](https://github.com/Amenulhaq/laravel-rest-api/wiki/Configuration)
+4. [Basic-Usage](https://github.com/Amenulhaq/laravel-rest-api/wiki/Basic-Usage)
+5. [Routing](https://github.com/Amenulhaq/laravel-rest-api/wiki/Routing)
+6. [Fetching-Results](https://github.com/Amenulhaq/laravel-rest-api/wiki/Fetching-Results)
+7. [Saving-and-Updating](https://github.com/Amenulhaq/laravel-rest-api/wiki/Saving-and-Updating)
+8. [Exceptions](https://github.com/Amenulhaq/laravel-rest-api/wiki/Exceptions)
+9. [Extending-Capabilities](https://github.com/Amenulhaq/laravel-rest-api/wiki/Extending-Capabilities)
+10. [Relations-Endpoint](https://github.com/Amenulhaq/laravel-rest-api/wiki/Relations-Endpoint)
