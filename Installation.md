@@ -30,6 +30,7 @@ It has been developed targeting Laravel 5.x and tested on Laravel 5.2 and Larave
 `"require": {
     "laravel-rest-api": "^4.0"
 }`
+</pre>
 
 5. If you are running Laravel 5.5 add this line to composer.json:
 <pre>
