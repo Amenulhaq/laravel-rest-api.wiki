@@ -4,7 +4,7 @@ You have a running API with just a few lines of code in your controller.
 
 **Note:** This package is still under development and not recommended for use in production.
 
-1. [Home](wiki)
+1. [Home](https://github.com/Amenulhaq/laravel-rest-api/wiki/)
 1. [Installation](https://github.com/Amenulhaq/laravel-rest-api/wiki/Installation)
 1. [Configuration](https://github.com/Amenulhaq/laravel-rest-api/wiki/Configuration)
 1. [Basic-Usage](https://github.com/Amenulhaq/laravel-rest-api/wiki/Basic-Usage)
