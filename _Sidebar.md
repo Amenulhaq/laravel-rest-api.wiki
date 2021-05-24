@@ -1,4 +1,4 @@
-1. [Home](wiki)
+1. [Home](https://github.com/Amenulhaq/laravel-rest-api/wiki/)
 2. [Installation](https://github.com/Amenulhaq/laravel-rest-api/wiki/Installation)
 3. [Configuration](https://github.com/Amenulhaq/laravel-rest-api/wiki/Configuration)
 4. [Basic-Usage](https://github.com/Amenulhaq/laravel-rest-api/wiki/Basic-Usage)
